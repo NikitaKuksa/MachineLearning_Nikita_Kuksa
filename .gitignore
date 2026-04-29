@@ -7,3 +7,6 @@ backups/milestones/
 
 # Verhindert versehentliches Einchecken des verschachtelten Repos
 /edu-code-course-ml/
+
+# MySQL credentials
+.my.cnf
