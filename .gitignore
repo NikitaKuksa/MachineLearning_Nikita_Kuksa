@@ -10,3 +10,5 @@ backups/milestones/
 
 # MySQL credentials
 .my.cnf
+
+.venv/
